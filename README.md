@@ -20,10 +20,10 @@ Backend- und Softwareentwickler mit Fokus auf **Go, Python und Systemautomatisie
 
 ### 📬 Kontakt
 
-- **E-Mail:** [E-Mail](mailto:vadyms0102@gmail.com)
-- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/vadym-shepel)
-- **XING:** [XING](https://www.xing.com/profile/Vadym_Shepel)
-- **Telegram:** [Telegram](https://t.me/basalten)
+- [E-Mail](mailto:vadyms0102@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/vadym-shepel)
+- [XING](https://www.xing.com/profile/Vadym_Shepel)
+- [Telegram](https://t.me/basalten)
 
 *Cogito ergo sum*
 
