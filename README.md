@@ -1,37 +1,30 @@
 # Hallo, ich bin Vadym Shepel! 👋
 
-Fachinformatiker für Systemintegration & Entwickler. 
-Ich schlage die Brücke zwischen Theorie und Praxis – von der Systemadministration bis zur Softwareentwicklung.
-
----
+Backend- und Softwareentwickler mit Fokus auf **Go, Python und Systemautomatisierung**. Ich entwickle performante B2B-Anwendungen, Schnittstellen für elektronische Rechnungsverarbeitung sowie containerisierte Linux-Infrastrukturen.
 
 ### 🚀 Mein Fokus
-- **Systemintegration:** Linux-Infrastrukturen (Ubuntu, Debian, Arch), Virtualisierung (Proxmox, Docker) & Netzwerktechnik.
-- **Softwareentwicklung:** Python, C++, Rust. Leidenschaft für Automatisierung und Reverse Engineering.
 
-### 🛠 Aktuelle Projekte
-Hier findest du meine wichtigsten Arbeiten:
+- **Softwareentwicklung:** Go (Golang), Python (Django, Celery), SQL, Wails, REST-APIs.
+- **B2B & FinTech-Standards:** XRechnung (CII/UBL), ZUGFeRD / Factur-X, DATEV-Export (SKR04).
+- **Infrastruktur & Security:** Linux, Docker, Proxmox, Windows Server, Netzwerksicherheit & Automatisierung (Bash, PowerShell).
 
-<!--*   **[Name deines neuen Projekts]** – *In Entwicklung*
-    *   Kurze Beschreibung: Was macht das Projekt? (z.B. Automatisierung von X, Integration von Y).
-    *   Stack: [Technologien einfügen]-->
-*   **IoT-Integration (Bluetooth-LED)** – Analyse von Protokollen und Python-basierte Steuerung.
-*   **Voice-Controlled AI Assistant** – Desktop-Automatisierung via Speech-to-Text.
+### 🛠 Ausgewählte Projekte
 
----
+- **[AurisDocs](https://github.com)** – Plattformübergreifende Desktop-Anwendung (Go, Wails, Vite) zum Parsen und Validieren deutscher E-Rechnungen (XRechnung/ZUGFeRD) inkl. DATEV- und Excel-Export.
+- **[Task Management Platform (Trello-Clone)](https://github.com)** – Containerisierte Kanban-Webanwendung (Python, Django, Celery, Docker Compose) mit asynchroner Hintergrundverarbeitung.
+
 <!--
 ### 📈 GitHub Stats
 *(Тут можно добавить виджеты статистики GitHub, если хочешь сделать профиль визуально интереснее)*
 -->
 
 ### 📬 Kontakt
-Du erreichst mich am besten über:
-- [LinkedIn](https://www.linkedin.com/in/vadym-shepel)
-- [XING](https://www.xing.com/profile/Vadym_Shepel)
-- [Telegram](https://t.me/basalten)
-- [E-Mail](mailto:vadyms0102@gmail.com?subject=Anfrage%20über%20GitHub)
 
----
+- **E-Mail:** [E-Mail](mailto:vadyms0102@gmail.com)
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/vadym-shepel)
+- **XING:** [XING](https://www.xing.com/profile/Vadym_Shepel)
+- **Telegram:** [Telegram](https://t.me/basalten)
+
 *Cogito ergo sum*
 
 <!--
